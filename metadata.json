@@ -1,0 +1,10 @@
+{
+  "name": "SpeakUp",
+  "description": "A confidential reporting portal emphasizing ease of use and language accessibility.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
